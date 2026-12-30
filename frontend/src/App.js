@@ -20,6 +20,7 @@ import Support from './pages/Support';
 import Research from './pages/Research';
 import ArticleDetail from './pages/ArticleDetail';
 import AppPage from './pages/AppPage';
+import AppVideo from './pages/AppVideo';
 import GetInvolved from './pages/GetInvolved';
 import Contact from './pages/Contact';
 import Shop from './pages/Shop';
@@ -78,6 +79,7 @@ function App() {
             </Route>
 
             <Route path="/events/:slug/feedback" element={<EventFeedback />} />
+            <Route path="/app/video/:id" element={<AppVideo />} />
 
             <Route path="/admin/setup-password" element={<SetupPassword />} />
             <Route path="/admin" element={<Admin />} />
