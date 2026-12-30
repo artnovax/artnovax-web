@@ -131,6 +131,8 @@ export const FOOTER = {
   },
   legal: [
     { label: 'Privacy Policy', href: '/privacy' },
+    { label: 'App Privacy', href: '/app/privacy' },
+    { label: 'Delete App Account', href: '/app/delete-account' },
     { label: 'Terms & Conditions', href: '/terms' },
     { label: 'Accessibility', href: '/accessibility' },
   ],

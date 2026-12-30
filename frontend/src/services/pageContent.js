@@ -199,6 +199,8 @@ export const INFORMATION_PAGE_KEYS = [
   'terms',
   'accessibility',
   'research_approach',
+  'app_privacy',
+  'delete_account',
 ];
 
 const INFORMATION_PAGE_DEFAULTS = {
@@ -355,6 +357,90 @@ const INFORMATION_PAGE_DEFAULTS = {
       {
         title: 'Transparency and corrections',
         body: 'We aim to name sources, conflicts, and limitations where relevant. If we identify a meaningful error or better evidence becomes available, we update the material and its review date.',
+      },
+    ],
+  },
+  app_privacy: {
+    eyebrow: "THE ARTNOVAX APP",
+    title: "App Privacy Policy",
+    intro: "This policy is about the ArtNovaX app for phones, tablets and computers. It explains what the app keeps about you, where it is kept, and what you can decide. Our website has its own privacy policy.",
+    updatedLabel: "Last updated: December 2026",
+    sections: [
+      {
+        title: "Who is responsible",
+        body: "ArtNovaX Mental Health Foundation, Nairobi, Kenya.\nEmail: info@artnovax.org\n\nWe handle personal data in line with Kenya’s Data Protection Act, 2019.",
+      },
+      {
+        title: "What stays on your device",
+        body: "Your drawings and what you write in the steps of a session stay on your device, where they are encrypted. We cannot see them and do not have a copy. If you delete the app or lose the device, they are gone.",
+      },
+      {
+        title: "What is kept in your account",
+        body: "• Your name, account name, email address and birth date\n• Your password, stored in a form that nobody can read\n• The sessions that you started or finished, and when\n• The moods, ratings and final notes that you choose to add\n• Your reminders, the topics that you want to avoid and your privacy choices\n• The communities that you join\n\nMoods and notes can say something about your health. You never have to add them, and the app works without them.",
+      },
+      {
+        title: "What we use it for",
+        body: "We use this information to show you your own journey on all your devices, to send you codes when you confirm your email address or set a new password, and to keep your account safe.\n\nOnly if you allow it, we also use your past sessions and moods to suggest sessions that may help you. This follows simple rules, and you can turn it off at any time. If you agreed to news by email, you can stop it at any time.",
+      },
+      {
+        title: "What we do not do",
+        body: "We do not sell your data. The app has no advertising. It does not read your contacts, your location, your camera or your microphone.",
+      },
+      {
+        title: "Who works for us",
+        body: "These companies store or send data for us:\n\n• Supabase: our database\n• Railway: our server\n• Resend: emails with codes\n\nTheir computers may be outside Kenya.",
+      },
+      {
+        title: "Videos from YouTube",
+        body: "Some steps offer a video from YouTube, a service of Google. Nothing is loaded from YouTube until you choose to watch. Then YouTube receives technical data such as your internet address, and its own privacy policy applies.",
+      },
+      {
+        title: "Getting help",
+        body: "The app shows numbers of help lines. We do not record that you opened this page or called a number.",
+      },
+      {
+        title: "How long we keep it",
+        body: "We keep your data for as long as you have an account. When you delete your account, your data is deleted from our database at once. Copies in security backups disappear when these backups are replaced.\n\nIf you wrote sessions for ArtNovaX, the sessions remain, but without your name.",
+      },
+      {
+        title: "Your rights",
+        body: "In the app, under Me and then Privacy and data, you can download your data, change your choices, or delete your account.\n\nYou can also write to info@artnovax.org to see, correct or delete your data, or to object to its use. If you are not happy with our answer, you can complain to the Office of the Data Protection Commissioner in Kenya.",
+      },
+      {
+        title: "Not a medical service",
+        body: "ArtNovaX does not replace medical or psychological treatment, and it is not an emergency service. In an emergency in Kenya, call 999.",
+      },
+      {
+        title: "Changes",
+        body: "When we change this policy, we change the date at the top. If a change is important, we tell you in the app or by email.",
+      },
+    ],
+  },
+  delete_account: {
+    eyebrow: "THE ARTNOVAX APP",
+    title: "Delete your ArtNovaX account",
+    intro: "You can delete your account in the app at any time. If you no longer have the app, you can ask us to do it.",
+    updatedLabel: "Last updated: December 2026",
+    sections: [
+      {
+        title: "In the app",
+        body: "1. Open ArtNovaX and choose Me.\n2. Choose Privacy and data.\n3. If you want to keep something, choose Download my data first.\n4. Choose Delete my account and enter your password.\n\nYour account is deleted at once. This cannot be undone.",
+      },
+      {
+        title: "Without the app",
+        body: "Send an email to info@artnovax.org from the email address of your account. Use the subject “Delete my account”. Please do not send your password.\n\nWe may ask you to confirm that the account is yours. We then delete it and tell you when it is done, within 30 days at the latest.",
+      },
+      {
+        title: "What is deleted",
+        body: "• Your name, account name, email address, birth date and password\n• Your sessions, moods, ratings and notes\n• Your reminders and privacy choices\n• Your memberships in communities, and communities that have no other members\n• When you delete in the app: the drawings and texts on that device\n\nIf you own a community with other members, give it to someone else first.",
+      },
+      {
+        title: "What is kept",
+        body: "If you wrote sessions for ArtNovaX, the sessions remain, but without your name. Copies in security backups disappear when these backups are replaced.\n\nOrders, donations and event registrations on our website are not part of your app account. Write to us if you want us to delete those too.",
+      },
+      {
+        title: "Delete only a part",
+        body: "You can delete single sessions from your journey without deleting your account. Open Journey in the app, choose a session, and then choose to delete it.",
       },
     ],
   },
