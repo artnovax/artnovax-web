@@ -61,6 +61,8 @@ function App() {
               <Route path="/newsletters" element={<NewsletterArchive />} />
               <Route path="/newsletters/:slug" element={<NewsletterDetail />} />
               <Route path="/app" element={<AppPage />} />
+              <Route path="/app/privacy" element={<InfoPage pageKey="app_privacy" activePath="/app" />} />
+              <Route path="/app/delete-account" element={<InfoPage pageKey="delete_account" activePath="/app" />} />
               <Route path="/get-involved" element={<GetInvolved />} />
               <Route path="/get-involved/shop" element={<Shop />} />
               <Route path="/get-involved/shop/:id" element={<ProductDetail />} />
