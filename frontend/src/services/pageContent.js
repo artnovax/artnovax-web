@@ -372,7 +372,7 @@ const INFORMATION_PAGE_DEFAULTS = {
       },
       {
         title: "Who can use the app",
-        body: "The app is for people aged 18 and over. We ask for your birth date when you create an account, and we do not accept younger people.\n\nIf you know that someone under 18 has an account, please write to info@artnovax.org. We will delete the account and its data.",
+        body: "The app is for people aged 18 to 30. We ask for your birth date when you create an account, and you can only join at this age. If you turn 31 later, you can keep your account.\n\nIf you know that someone under 18 has an account, please write to info@artnovax.org. We will delete the account and its data.",
       },
       {
         title: "What stays on your device",
@@ -444,7 +444,7 @@ const INFORMATION_PAGE_DEFAULTS = {
       },
       {
         title: "Accounts of people under 18",
-        body: "The app is for people aged 18 and over. If you know that someone younger has an account, please write to info@artnovax.org. We will delete the account and its data.",
+        body: "The app is for people aged 18 to 30. If you know that someone under 18 has an account, please write to info@artnovax.org. We will delete the account and its data.",
       },
       {
         title: "Delete only a part",

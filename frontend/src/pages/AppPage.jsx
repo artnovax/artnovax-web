@@ -233,7 +233,7 @@ const AppPage = () => {
             </a>
           </div>
           <p className="fade-up delay-3 mt-4 text-[13.5px] text-ink/80">
-            The app is for people aged 18 and over.
+            The app is for people aged 18 to 30.
           </p>
           <div className="mt-8 grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-4">
             {pageContent.bullets.map((b) => (
