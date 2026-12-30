@@ -371,6 +371,10 @@ const INFORMATION_PAGE_DEFAULTS = {
         body: "ArtNovaX Mental Health Foundation, Nairobi, Kenya.\nEmail: info@artnovax.org\n\nWe handle personal data in line with Kenya’s Data Protection Act, 2019.",
       },
       {
+        title: "Who can use the app",
+        body: "The app is for people aged 18 to 30. We ask for your birth date when you create an account, and you can only join at this age. If you turn 31 later, you can keep your account.\n\nIf you know that someone under 18 has an account, please write to info@artnovax.org. We will delete the account and its data.",
+      },
+      {
         title: "What stays on your device",
         body: "Your drawings and what you write in the steps of a session stay on your device, where they are encrypted. We cannot see them and do not have a copy. If you delete the app or lose the device, they are gone.",
       },
@@ -437,6 +441,10 @@ const INFORMATION_PAGE_DEFAULTS = {
       {
         title: "What is kept",
         body: "If you wrote sessions for ArtNovaX, the sessions remain, but without your name. Copies in security backups disappear when these backups are replaced.\n\nOrders, donations and event registrations on our website are not part of your app account. Write to us if you want us to delete those too.",
+      },
+      {
+        title: "Accounts of people under 18",
+        body: "The app is for people aged 18 to 30. If you know that someone under 18 has an account, please write to info@artnovax.org. We will delete the account and its data.",
       },
       {
         title: "Delete only a part",
